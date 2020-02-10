@@ -4,10 +4,10 @@
 
 ### Team
 
-* Group member 1 name, email
-* Group member 2 name, email
-* Group member 3 name, email
-* Group member 4 name, email
+* Gustavo Torres, up201706473@fe.up.pt
+* Joaquin Rodrigues, up201704844@fe.up.pt
+* Pedro Esteves, up201705160@fe.up.pt
+* Vitor Ventuzelos, up201706403@fe.up.pt
 
 ### Artefacts
 
