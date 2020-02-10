@@ -5,7 +5,7 @@
 ### Team
 
 * Gustavo Torres, up201706473@fe.up.pt
-* Joaquin Rodrigues, up201704844@fe.up.pt
+* Joaquim Rodrigues, up201704844@fe.up.pt
 * Pedro Esteves, up201705160@fe.up.pt
 * Vitor Ventuzelos, up201706403@fe.up.pt
 
