@@ -1,4 +1,4 @@
-# ProductName (e.g. MediaLibrary 2018)
+# UConnect
 
 ## Project
 
@@ -27,4 +27,4 @@
   * [A10: Presentation and discussion](a10)
 
 ***
-GROUP20gg, DD/MM/2020
+GROUP2034, 12/02/2020
